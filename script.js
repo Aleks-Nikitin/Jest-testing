@@ -46,3 +46,11 @@ export function ceaserCipher(string,shiftNum){
    });
    return final
 }
+export function analyzeArr(arr){
+return{
+    average: (arr.reduce((current,previous)=> current+previous,0))/(arr.length),
+    length: arr.length,
+    min: Math.min(...arr),
+    max: Math.max(...arr)
+}
+}
